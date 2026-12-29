@@ -14,8 +14,14 @@ DEFAULT_CONFIDENCE = float(os.getenv("DEFAULT_CONFIDENCE", "0.25"))
 MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "20"))
 MAX_UPLOAD_BYTES = MAX_UPLOAD_MB * 1024 * 1024
 
-# Thời lượng video tối đa (giây) - dùng cho API video ở phần sau
+# Giới hạn xử lý video
 MAX_VIDEO_SECONDS = int(os.getenv("MAX_VIDEO_SECONDS", "10"))
+MAX_VIDEO_WIDTH = int(os.getenv("MAX_VIDEO_WIDTH", "640"))
+
+# Thư mục lưu video kết quả & thời gian tự xóa (giây)
+RESULTS_DIR = Path(os.getenv("RESULTS_DIR", "/tmp/yolo_results"))
+RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+RESULT_TTL_SECONDS = int(os.getenv("RESULT_TTL_SECONDS", "600"))
 
 # Danh sách origin được phép gọi CORS
 ALLOWED_ORIGINS = [
