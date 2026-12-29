@@ -1,0 +1,23 @@
+# Python
+backend/venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Model weights & temporary outputs
+*.pt
+*.mp4
+!samples/
+results/
+tmp/
+*.tmp
