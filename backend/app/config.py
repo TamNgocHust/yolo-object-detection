@@ -26,6 +26,9 @@ RESULT_TTL_SECONDS = int(os.getenv("RESULT_TTL_SECONDS", "600"))
 # Danh sách origin được phép gọi CORS
 ALLOWED_ORIGINS = [
     origin.strip().rstrip("/")
-    for origin in os.getenv("ALLOWED_ORIGINS", "http://localhost:5173").split(",")
+    for origin in os.getenv(
+        "ALLOWED_ORIGINS",
+        "http://localhost:5173,http://127.0.0.1:5173",
+    ).split(",")
     if origin.strip()
 ]
