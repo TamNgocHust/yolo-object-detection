@@ -1,0 +1,64 @@
+[
+    {
+        "Name": "yolo-object-detection_default",
+        "Id": "035314cbf1343572bbc4975f4135152b77adc6d972cffad7867407bce806c7da",
+        "Created": "2026-12-30T03:47:58.233515729Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "a5b83a49c1c6fc10dea5dcc0583998ef0a852a9c6488a5de82ad4dfeb708ec64",
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "yolo-object-detection",
+            "com.docker.compose.version": "5.8.1"
+        },
+        "Containers": {
+            "5d9fdccf3a212a0f40e2e07bb4ebe7b4a184af0984eb2a0d4c1386cb67b0de54": {
+                "Name": "yolo-object-detection-backend-1",
+                "EndpointID": "b578e8ed4c75864882b4668490b4a99e805cd729fef3f140715c9af8f59027b1",
+                "MacAddress": "66:ba:80:c5:d3:2c",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            },
+            "af8cac9a782000381cd4a769b12e161a077a89fdd32a74e3ad6b5aeed9599d65": {
+                "Name": "yolo-object-detection-frontend-1",
+                "EndpointID": "cea54f604f8cac5a6debee6193b51e0023ccff2fe27b5b0bb6c4fcec9062313b",
+                "MacAddress": "6e:10:27:d6:bd:bb",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.18.0.0/16": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 65531
+                    }
+                }
+            }
+        }
+    }
+]

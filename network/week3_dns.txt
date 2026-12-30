@@ -1,0 +1,46 @@
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> yolo-object-detection-api.onrender.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 50503
+;; flags: qr rd ra; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;yolo-object-detection-api.onrender.com.	IN A
+
+;; ANSWER SECTION:
+yolo-object-detection-api.onrender.com.	194 IN CNAME gcp-us-west1-1.origin.onrender.com.
+gcp-us-west1-1.origin.onrender.com. 300	IN CNAME gcp-us-west1-1.origin.onrender.com.cdn.cloudflare.net.
+gcp-us-west1-1.origin.onrender.com.cdn.cloudflare.net. 195 IN A	216.24.57.16
+gcp-us-west1-1.origin.onrender.com.cdn.cloudflare.net. 195 IN A	216.24.57.18
+
+;; Query time: 46 msec
+;; SERVER: 10.255.255.254#53(10.255.255.254) (UDP)
+;; WHEN: Wed Dec 30 10:37:27 +07 2026
+;; MSG SIZE  rcvd: 202
+
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> yolo-object-detection-web.onrender.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 8278
+;; flags: qr rd ra; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;yolo-object-detection-web.onrender.com.	IN A
+
+;; ANSWER SECTION:
+yolo-object-detection-web.onrender.com.	300 IN CNAME gcp-us-west1-1.origin.onrender.com.
+gcp-us-west1-1.origin.onrender.com. 300	IN CNAME gcp-us-west1-1.origin.onrender.com.cdn.cloudflare.net.
+gcp-us-west1-1.origin.onrender.com.cdn.cloudflare.net. 300 IN A	216.24.57.18
+gcp-us-west1-1.origin.onrender.com.cdn.cloudflare.net. 300 IN A	216.24.57.16
+
+;; Query time: 41 msec
+;; SERVER: 10.255.255.254#53(10.255.255.254) (UDP)
+;; WHEN: Wed Dec 30 10:37:27 +07 2026
+;; MSG SIZE  rcvd: 202
+
